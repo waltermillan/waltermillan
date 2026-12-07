@@ -4,8 +4,6 @@
 
 I design and build backend services with a strong focus on clean, maintainable architecture: Clean Architecture, Hexagonal (Ports & Adapters) and DDD. I've also spent several years leading development teams.
 
-🔎 **Currently open to new opportunities** (Málaga · on-site, hybrid or remote).
-
 ---
 
 ## 💼 Experience
