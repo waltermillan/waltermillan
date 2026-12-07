@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Walter Millán 👋
 
-<!--
-**waltermillan/waltermillan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Tech Lead & Senior Backend Developer** specialized in **.NET / C#**, based in Málaga, Spain.
 
-Here are some ideas to get you started:
+I design and build backend services with a strong focus on clean, maintainable architecture: Clean Architecture, Hexagonal (Ports & Adapters) and DDD. I've also spent several years leading development teams.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔎 **Currently open to new opportunities** (Málaga · on-site, hybrid or remote).
+
+---
+
+## 💼 Experience
+
+- **NTT DATA** (Málaga) — Backend Developer .NET (2026) · Tech Lead of the SmartWaste team (2025), leading 5 backend developers and 1 frontend developer alongside QA, SM and PO.
+- **ICBC Argentina** — Tech Lead (2019–2024), leading a team of 6 developers (internal and external) together with QA, PO and SM.
+
+## 🛠️ Tech Stack
+
+**Backend:** C#, .NET 8/9, ASP.NET Core Web API, Entity Framework Core
+**Architecture:** Clean Architecture, Hexagonal, DDD, Layered
+**Databases:** SQL Server, Oracle, MongoDB
+**Cloud & DevOps:** Azure, Docker / Docker Compose, GitHub Actions (CI)
+**Frontend:** Angular 18
+**Other:** JWT authentication, unit & integration testing
+
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [RentingFleet](https://github.com/waltermillan/RentingFleet) | REST microservice for a vehicle renting fleet following
