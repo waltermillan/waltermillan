@@ -10,8 +10,8 @@ I design and build backend services with a strong focus on clean, maintainable a
 
 ## 💼 Experience
 
-- **NTT DATA** (Málaga) — Backend Developer .NET (2026) · Tech Lead of the SmartWaste team (2025), leading 5 backend developers and 1 frontend developer alongside QA, SM and PO.
-- **ICBC Argentina** — Tech Lead (2019–2024), leading a team of 6 developers (internal and external) together with QA, PO and SM.
+- **NTT DATA** (Málaga) — Backend Developer .NET (2026) · Tech Lead of the SmartWaste team (2025), working closely with QA, SM and PO.
+- **ICBC Argentina** — Tech Lead (2019–2024), leading a development team of internal and external developers alongside QA, PO and SM.
 
 ## 🛠️ Tech Stack
 
