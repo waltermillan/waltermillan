@@ -31,5 +31,5 @@ I design and build backend services with a strong focus on clean, maintainable a
 
 ## 📫 Contact
 
-- LinkedIn: [Walter Millán]([https://www.linkedin.com/in/YOUR-PROFILE](https://www.linkedin.com/in/waltermillan/))
+- LinkedIn: [Walter Millán](https://www.linkedin.com/in/waltermillan/)
 - Email: walter980@gmail.com
