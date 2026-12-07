@@ -1,4 +1,4 @@
-# Hi, I'm Walter Millán 👋
+# Walter Millán
 
 **Tech Lead & Senior Backend Developer** specialized in **.NET / C#**, based in Málaga, Spain.
 
