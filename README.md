@@ -14,10 +14,10 @@ I design and build backend services with a strong focus on clean, maintainable a
 ## 🛠️ Tech Stack
 
 **Backend:** C#, .NET 8/9, ASP.NET Core Web API, Entity Framework Core
-**Architecture:** Clean Architecture, Hexagonal, DDD, Layered
+**Architecture:** Clean Architecture, Hexagonal, Onion, DDD, Layered
 **Databases:** SQL Server, Oracle, MongoDB
 **Cloud & DevOps:** Azure, Docker / Docker Compose, GitHub Actions (CI)
-**Frontend:** Angular 18
+**Frontend:** Angular 18/19
 **Other:** JWT authentication, unit & integration testing
 
 ## 🚀 Featured Projects
@@ -25,6 +25,7 @@ I design and build backend services with a strong focus on clean, maintainable a
 | Project | Description | Stack |
 |---|---|---|
 | [RentingFleet](https://github.com/waltermillan/RentingFleet) | REST microservice for a vehicle renting fleet following Clean, Hexagonal and DDD | .NET 9 · MongoDB · Docker |
+| [StudentManagement](https://github.com/waltermillan/StudentManagement) | Student and course enrollment system with business rules, JWT and ProblemDetails, covered by unit and integration tests | .NET 9 · EF Core · SQL Server · Angular 19 |
 | [HackerNews](https://github.com/waltermillan/HackerNews) | API serving the best Hacker News stories from a background-refreshed in-memory snapshot | ASP.NET Core 8 · CI |
 | [Sellers](https://github.com/waltermillan/Sellers) | Sales management app with JWT auth and an Angular frontend | .NET 9 · EF Core · Oracle · Angular 18 |
 | [SpainCities](https://github.com/waltermillan/SpainCities) | Interactive map of Spain's autonomous communities | .NET 9 · SQL Server · Angular 18 · Docker |
